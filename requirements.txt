@@ -1,4 +1,4 @@
 joblib
 streamlit
 xgboost
-scikit -learn
+scikit-learn
